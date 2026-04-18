@@ -1,0 +1,22 @@
+{
+  "name": "api-metode-numerik",
+  "version": "1.0.0",
+  "description": "api untuk aplikasi metode numerik",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sakibfaturrahman/api-metode-numerik.git"
+  },
+  "author": "sakib",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sakibfaturrahman/api-metode-numerik/issues"
+  },
+  "homepage": "https://github.com/sakibfaturrahman/api-metode-numerik#readme",
+  "dependencies": {
+    "mathjs": "^15.2.0"
+  }
+}
